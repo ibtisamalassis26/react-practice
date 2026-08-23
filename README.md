@@ -1,16 +1,19 @@
-# React + Vite
+# Bus Route & Schedule API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Backend API built with FastAPI for the Bus Route & Schedule Portal.
 
-Currently, two official plugins are available:
+## How to Run
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Activate virtual environment:
+   `source venv/bin/activate`
 
-## React Compiler
+2. Install dependencies:
+   `pip install -r requirements.txt`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+3. Start server:
+   `uvicorn main:app --reload`
 
-## Expanding the ESLint configuration
+4. Interactive Docs:
+   `http://127.0.0.1:8000/docs`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+You are all set and ready for the student evaluation! Let me know if you want to practice any of the potential evaluation questions from the guide.
